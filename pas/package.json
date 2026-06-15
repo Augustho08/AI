@@ -1,0 +1,20 @@
+{
+  "name": "singularity-cosmic",
+  "version": "0.1.0",
+  "description": "Experiência cinematográfica do universo — Three.js WebGL",
+  "main": "electron/main.js",
+  "scripts": {
+    "start": "electron .",
+    "serve": "node -e \"require('http').createServer((req,res)=>{const fs=require('fs');const path=require('path');let p=path.join(process.cwd(), req.url==='/'?'/index.html':req.url);fs.readFile(p,(err,data)=>{if(err){res.statusCode=404;res.end('404') }else{res.end(data)}})}).listen(8080);console.log('simple server: http://localhost:8080')\"",
+    "dev": "concurrently \"npm:serve\" \"wait-on http://localhost:8080 && electron .\"",
+    "lint": "echo \"no lint configured\""
+  },
+  "keywords": ["threejs","webgl","electron","cosmos"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.0.0",
+    "electron": "^26.0.0",
+    "wait-on": "^7.0.0"
+  }
+}

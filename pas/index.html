@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no" />
+  <title>Universo Cinematográfico</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="container">
+    <canvas id="webgl"></canvas>
+  </div>
+  <div id="ui">
+    <div class="panel" id="infoPanel">
+      <div id="stageLabel">#01  Big Bang</div>
+      <p id="infoText">Singularidade condensada, energia imensurável e um pulso de luz atravessando a tela.</p>
+    </div>
+    <button id="startButton">Iniciar Universo</button>
+    <div class="overlay">
+      <span>Toque e arraste para rotacionar</span>
+      <span>Pinça para aproximar/distanciar</span>
+      <span>Dois dedos para mover livremente</span>
+      <span id="qualityLabel">Modo: Automático</span>
+    </div>
+  </div>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
